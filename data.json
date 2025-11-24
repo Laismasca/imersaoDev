@@ -1,0 +1,313 @@
+[
+  {
+    "nome": "Angular",
+    "descricao": "Framework front-end abrangente mantido pelo Google para construir aplicações de página única (SPAs) complexas.",
+    "ano": 2016,
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "spa",
+      "google"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma distribuída de streaming de eventos, usada para construir pipelines de dados e aplicações em tempo real.",
+    "ano": 2011,
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "backend"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da AWS que permite executar código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "ano": 2014,
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "faas",
+      "backend"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# é uma linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/",
+    "tags": []
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação otimizada para cliente, desenvolvida pelo Google, e usada principalmente pelo framework Flutter.",
+    "ano": 2011,
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "frontend",
+      "google"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres leves e portáteis.",
+    "ano": 2013,
+    "link": "https://www.docker.com/",
+    "tags": [
+      "ferramenta",
+      "devops",
+      "containerização",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "GitHub Actions",
+    "descricao": "Plataforma de CI/CD que permite automatizar workflows de desenvolvimento diretamente no repositório GitHub.",
+    "ano": 2018,
+    "link": "https://github.com/features/actions",
+    "tags": [
+      "devops",
+      "ci/cd",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Uma linguagem de programação compilada e concorrente, desenvolvida pelo Google, ideal para sistemas de rede e infraestrutura.",
+    "ano": 2009,
+    "link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "sistemas"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs e um runtime para cumprir essas consultas com seus dados existentes, permitindo que o cliente solicite exatamente o que precisa.",
+    "ano": 2015,
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "protocolo",
+      "backend",
+      "consulta de dados"
+    ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos e multiplataforma.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/javase/17/docs/api/",
+    "tags": []
+  },
+  {
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem da web.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": []
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem moderna e concisa que roda na JVM e é a linguagem preferida para desenvolvimento Android.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "jvm",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "ano": 2014,
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "cloud native",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, que oferece alta flexibilidade e escalabilidade horizontal.",
+    "ano": 2009,
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React full-stack que habilita renderização do lado do servidor (SSR), geração estática (SSG) e outras funcionalidades de produção.",
+    "ano": 2016,
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "full-stack",
+      "ssr"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Sistema de monitoramento e alerta open-source com um modelo de dados de séries temporais flexível, amplamente usado em ambientes Kubernetes.",
+    "ano": 2012,
+    "link": "https://prometheus.io/",
+    "tags": [
+      "devops",
+      "monitoramento",
+      "séries temporais",
+      "alerta"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Poderoso sistema de banco de dados relacional open-source, conhecido por sua robustez e conformidade com padrões.",
+    "ano": 1996,
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "open-source"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "O JS é a linguagem da ciência de dados.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/",
+    "tags": []
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca front-end para construir interfaces de usuário baseadas em componentes declarativos, mantida pelo Facebook (Meta).",
+    "ano": 2013,
+    "link": "https://reactjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "biblioteca",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Estrutura de dados em memória, usada como cache, broker de mensagens e banco de dados NoSQL de alto desempenho.",
+    "ano": 2009,
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "cache",
+      "em memória"
+    ]
+  },
+  {
+    "nome": "Ruby",
+    "descricao": "Ruby é uma linguagem de programação dinâmica e de código aberto com foco em simplicidade e produtividade.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/documentation/",
+    "tags": []
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem focada em segurança de memória e performance, frequentemente usada para desenvolvimento de sistemas operacionais e embarcados.",
+    "ano": 2010,
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "segurança de memória"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a criação de aplicações Spring independentes e prontas para produção com configuração mínima.",
+    "ano": 2014,
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "jvm",
+      "microsserviços"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um compilador que converte componentes declarativos em código Vanilla DOM altamente eficiente, movendo o trabalho para a etapa de build.",
+    "ano": 2016,
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para iOS, macOS, watchOS e tvOS, focada em segurança e velocidade.",
+    "ano": 2014,
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "desenvolvimento nativo"
+    ]
+  },
+  {
+    "nome": "TensorFlow",
+    "descricao": "Plataforma open-source para aprendizado de máquina, usada para desenvolver e treinar modelos de machine learning e redes neurais.",
+    "ano": 2015,
+    "link": "https://www.tensorflow.org/",
+    "tags": [
+      "inteligência artificial",
+      "machine learning",
+      "framework",
+      "big data"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura em nuvens públicas e privadas.",
+    "ano": 2014,
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud computing",
+      "automação"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset de JavaScript que adiciona tipagem estática opcional, compilando para JavaScript puro.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática"
+    ]
+  }
+]
